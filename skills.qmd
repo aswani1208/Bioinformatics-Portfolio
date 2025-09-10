@@ -1,0 +1,9 @@
+---
+title: "Skills"
+format: html
+---
+
+
+**Programming:** Python, R, Bash, SQL  
+**Tools:** Nextflow, Snakemake, Docker, Git, HPC  
+**Analysis:** RNA-seq, WGS, Microbiome, Metabolomics, Machine Learning

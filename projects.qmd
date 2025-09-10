@@ -1,0 +1,20 @@
+---
+title: "Projects"
+format: html
+---
+
+
+## Metabolome Analysis
+
+-   Tools: R, ggplot2, network analysis
+-   GitHub: [Link]() 
+
+## TCGA Pan-Cancer Study
+
+-   Tools: R, PCA, survival analysis
+-   GitHub: [Link]()
+
+## WGS Pipeline (Nextflow)
+
+-   Automated variant calling pipeline
+-   GitHub: [Link]()

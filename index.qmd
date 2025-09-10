@@ -1,0 +1,16 @@
+---
+title: "About Me"
+format: html
+---
+
+# Hello, I'm Aswani Krishna P
+
+I am a Bioinformatics researcher with experience in:
+
+-   NGS Data Analysis
+-   RNA-Seq Analysis
+-   Metabolomics Data Analysis
+-   Pipeline development (Nextflow)
+-   R, Python, Bash
+
+You can explore my **projects** and **skills** from the menu above.

@@ -1,0 +1,20 @@
+{
+  "about.qmd": {
+    "about.html": "d7cfbe5f"
+  },
+  "hello.qmd": {
+    "hello.html": "8c83717c"
+  },
+  "index.qmd": {
+    "index.html": "c6374eb6"
+  },
+  "contact.qmd": {
+    "contact.html": "12cf9fe8"
+  },
+  "projects.qmd": {
+    "projects.html": "db0bff71"
+  },
+  "skills.qmd": {
+    "skills.html": "aa117335"
+  }
+}

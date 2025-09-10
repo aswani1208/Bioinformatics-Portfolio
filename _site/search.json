@@ -1,0 +1,79 @@
+[
+  {
+    "objectID": "skills.html",
+    "href": "skills.html",
+    "title": "Skills",
+    "section": "",
+    "text": "Programming: Python, R, Bash, SQL\nTools: Nextflow, Snakemake, Docker, Git, HPC\nAnalysis: RNA-seq, WGS, Microbiome, Metabolomics, Machine Learning"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Hello, I’m Aswani Krishna P\nI am a Bioinformatics researcher with experience in:\n\nNGS Data Analysis\nRNA-Seq Analysis\nMetabolomics Data Analysis\nPipeline development (Nextflow)\nR, Python, Bash\n\nYou can explore my projects and skills from the menu above."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Email: aswanikrishnap1994@gmail.com\n\nGitHub: github.com/aswani1208\n\nLinkedIn: linkedin.com/in/aswani-krishna-p-a00374102"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n\nCode\n1 + 1\n\n\n[1] 2"
+  },
+  {
+    "objectID": "hello.html",
+    "href": "hello.html",
+    "title": "Hello, Quarto",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "hello.html#meet-quarto",
+    "href": "hello.html#meet-quarto",
+    "title": "Hello, Quarto",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "hello.html#meet-the-penguins",
+    "href": "hello.html#meet-the-penguins",
+    "title": "Hello, Quarto",
+    "section": "Meet the penguins",
+    "text": "Meet the penguins\n\nThe penguins data from the palmerpenguins package contains size measurements for 344 penguins from three species observed on three islands in the Palmer Archipelago, Antarctica.\nThe plot below shows the relationship between flipper and bill lengths of these penguins."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Tools: R, ggplot2, network analysis\nGitHub: Link"
+  },
+  {
+    "objectID": "projects.html#metabolome-analysis",
+    "href": "projects.html#metabolome-analysis",
+    "title": "Projects",
+    "section": "",
+    "text": "Tools: R, ggplot2, network analysis\nGitHub: Link"
+  },
+  {
+    "objectID": "projects.html#tcga-pan-cancer-study",
+    "href": "projects.html#tcga-pan-cancer-study",
+    "title": "Projects",
+    "section": "TCGA Pan-Cancer Study",
+    "text": "TCGA Pan-Cancer Study\n\nTools: R, PCA, survival analysis\nGitHub: Link"
+  },
+  {
+    "objectID": "projects.html#wgs-pipeline-nextflow",
+    "href": "projects.html#wgs-pipeline-nextflow",
+    "title": "Projects",
+    "section": "WGS Pipeline (Nextflow)",
+    "text": "WGS Pipeline (Nextflow)\n\nAutomated variant calling pipeline\nGitHub: Link"
+  }
+]
